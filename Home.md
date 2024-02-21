@@ -1,7 +1,7 @@
 # Welcome to the Generational Heritage wiki!
 
 ## Use case diagram
-![Use case diagram of user flows](assets/design-overview.drawio.png)
+![Use case diagram of user flows](assets/use-case-diagram.png)
 
 
 ## Dizájn:
