@@ -13,12 +13,12 @@
 - Ingress/LoadBalancer: *[Traefik](https://traefik.io/)*
 - Authentication and user management: *[Zitadel](https://zitadel.com/)*
 - Authorization: *A [Go](https://go.dev/) microservice that checks user relationship with other data*
-- Static Hosting: *[Cloudflare](https://www.cloudflare.com/) pages*
 - Frontend: *[Svelte-kit](https://kit.svelte.dev/)*
 - Backend: *[Go](https://go.dev/) microservice that does the business logic*
 
 #### Infrastructure / Infrastruktúra:
 - Cloud provider: *OCI* ([freetier 6ocpu and 26gb ram](https://www.oracle.com/cloud/free/?intcmp=ohp052322ocift#free-cloud-trial))
+- Static Hosting: *[Cloudflare](https://www.cloudflare.com/) pages*
 - Container orchestration: *[OKE](https://www.oracle.com/cloud/cloud-native/container-engine-kubernetes/)*
 - Deployment: *[ArgoCD](https://argoproj.github.io/)*
 - DNS and proxy provider: *[Cloudflare](https://www.cloudflare.com/)*
