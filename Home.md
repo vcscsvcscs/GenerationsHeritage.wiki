@@ -23,6 +23,9 @@
 - Deployment: *[ArgoCD](https://argoproj.github.io/)*
 - DNS and proxy provider: *[Cloudflare](https://www.cloudflare.com/)*
 
+##### Infrastructure code repository / Az infrastrukúra kódba foglalva:
+*[OCI Kubernetes cluster with traefik and argo](https://github.com/vcscsvcscs/OCI-Kubernetes-cluster-with-traefik)*
+
 ## Backend Service
 ![Diagram of the backend service](assets/backend-diagram.drawio.png)
 
